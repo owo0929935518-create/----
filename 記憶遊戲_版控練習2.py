@@ -1,3 +1,7 @@
+#
+# Author: F111194106, Ming-Jun Chang
+#
+
 import tkinter as tk
 from tkinter import messagebox
 import random
